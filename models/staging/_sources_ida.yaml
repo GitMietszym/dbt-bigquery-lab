@@ -1,0 +1,15 @@
+  version: 3
+
+sources:
+  - name: IDA_project
+    database: ib-grupa2
+    schema: IDA_project
+    tables:
+      - name: customers
+        identifier: customers
+      - name: movies
+        identifier: movies
+      - name: ratings
+        identifier: ratings
+      - name: rents
+        identifier: rents
