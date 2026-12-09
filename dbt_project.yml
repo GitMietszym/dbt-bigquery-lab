@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-
-=======
->>>>>>> c2949b65482c878a90b36b7e6f4afabcdf6e264f
 # Name your project! Project names should contain only lowercase characters
 # and underscores. A good package name should reflect your organization's
 # name or the intended use of these models
@@ -38,16 +34,10 @@ clean-targets:         # directories to be removed by `dbt clean`
 # continue to be built as views. These settings can be overridden in the individual model files
 # using the `{{ config(...) }}` macro.
 
-<<<<<<< HEAD
 models:
   my_new_project:
     # Applies to all files under models/example/
     example:
       +materialized: table
-=======
-#models:
-#  my_new_project:
-#    # Applies to all files under models/example/
-#    example:
-#      +materialized: table
->>>>>>> c2949b65482c878a90b36b7e6f4afabcdf6e264f
+
+
